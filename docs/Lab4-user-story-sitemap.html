@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Lab 4 – User story và sitemap iMeoShop</title>
+<style>body{font:17px/1.6 "Segoe UI",sans-serif;color:#1d1d1f;max-width:1000px;margin:35px auto;padding:0 24px}h1{font-size:30px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:9px;text-align:left}th{background:#f5f5f7}.layout{border:2px solid #0066cc;border-radius:12px;padding:16px;margin-top:20px}.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.routes div{padding:14px;background:#f5f5f7;border-radius:8px}small{color:#515154}@media print{body{margin:0;font-size:12pt}}</style>
+<h1>LAB 4 – USER STORY VÀ SITEMAP iMeoShop</h1><p>Họ và tên: <b>Võ Phạm Thiên Tân</b><br>Môn học: Công nghệ lập trình hiện đại</p>
+<h2>User story – vai trò Khách hàng</h2><ol>
+<li>Là khách hàng, tôi muốn xem và tìm kiếm sản phẩm Apple để chọn thiết bị phù hợp.</li>
+<li>Là khách hàng, tôi muốn lọc theo danh mục và sắp xếp giá để so sánh các sản phẩm.</li>
+<li>Là khách hàng, tôi muốn xem chi tiết và chọn số lượng để thêm sản phẩm vào giỏ.</li>
+<li>Là khách hàng, tôi muốn tăng, giảm, xóa sản phẩm trong giỏ để điều chỉnh đơn mua.</li>
+<li>Là khách hàng, tôi muốn giỏ hàng vẫn còn khi tải lại trang để không phải chọn lại từ đầu.</li>
+<li>Là khách hàng, tôi muốn xem các sản phẩm tương tự để có thêm lựa chọn.</li></ol>
+<h2>Sitemap</h2><div class="layout"><b>Layout chung: Header → Nội dung trang (Outlet) → Footer</b>
+<div class="routes"><div><b>Trang chủ</b><br>/</div><div><b>Chi tiết sản phẩm</b><br>/products/:id</div><div><b>Giỏ hàng</b><br>/cart</div><div><b>Giới thiệu</b><br>/about</div><div><b>Danh mục</b><br>/category/:name</div><div><b>Không tìm thấy</b><br>*</div></div></div>
+<p>Trang chủ → Chi tiết → Mua ngay → Giỏ hàng.<br>Chi tiết → Danh mục hoặc sản phẩm tương tự.<br>Header → Trang chủ / Giới thiệu / Giỏ hàng. Trang 404 → Trang chủ.</p></html>

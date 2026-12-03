@@ -8,6 +8,7 @@ export type Product = {
   image: string;
   category: ProductCategory;
   stock: number;
+  description?: string;
 };
 
 function appleImage(filename: string) {

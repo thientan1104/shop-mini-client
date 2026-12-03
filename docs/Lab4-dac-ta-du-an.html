@@ -1,0 +1,25 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Đặc tả dự án cuối kỳ – iMeoShop</title>
+<style>@page{size:A4;margin:16mm}body{font:14px/1.4 "Segoe UI",sans-serif;color:#1d1d1f;max-width:950px;margin:24px auto;padding:0 20px}h1{font-size:26px}h2{font-size:19px;margin:14px 0 7px}p{margin:7px 0}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px;text-align:left}th{background:#f5f5f7}.page{break-after:page}.page:last-child{break-after:auto}.maps{display:flex;gap:8px;flex-wrap:wrap}.maps span{border:1px solid #aaa;padding:8px}.wireframes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.frame{border:2px solid #555;padding:10px;min-height:330px}.box{border:1px solid #aaa;padding:12px;margin:9px 0;text-align:center;background:#fafafa}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.grid div{border:1px solid #ccc;padding:14px 3px;text-align:center}.note{color:#515154}@media print{body{margin:0;padding:0;font-size:11pt}.frame{min-height:280px}}</style>
+<section class="page"><h1>ĐẶC TẢ DỰ ÁN CUỐI KỲ – iMeoShop</h1><p><b>Sinh viên:</b> Võ Phạm Thiên Tân<br><b>Môn học:</b> Công nghệ lập trình hiện đại</p>
+<h2>1. Đề tài và phạm vi</h2><p>Website bán thiết bị Apple, gồm iPhone, iPad, Mac và Apple Watch. Kế thừa bài thực hành ShopMini bằng React và TypeScript. Giao diện dùng trắng, đen, xám và xanh dương. Hình ảnh lấy từ Apple; giá và tồn kho minh họa.</p>
+<p>Khách hàng xem, tìm kiếm sản phẩm và quản lý giỏ hàng. Chức năng đặt hàng sẽ bổ sung khi học phần back-end; bản Lab 4 chưa gửi đơn hàng và chưa thanh toán trực tuyến.</p>
+<h2>2. User story và ưu tiên MoSCoW</h2>
+<table><tr><th>Mã</th><th>User story</th><th>Ưu tiên</th></tr>
+<tr><td>US01</td><td>Là khách hàng, tôi muốn xem danh sách sản phẩm để chọn thiết bị phù hợp.</td><td>Must</td></tr>
+<tr><td>US02</td><td>Là khách hàng, tôi muốn tìm tên và lọc danh mục để tìm sản phẩm nhanh hơn.</td><td>Must</td></tr>
+<tr><td>US03</td><td>Là khách hàng, tôi muốn xem mô tả, giá và tồn kho để quyết định mua.</td><td>Must</td></tr>
+<tr><td>US04</td><td>Là khách hàng, tôi muốn thêm, sửa số lượng và xóa trong giỏ để điều chỉnh đơn mua.</td><td>Must</td></tr>
+<tr><td>US05</td><td>Là khách hàng, tôi muốn giỏ hàng còn sau F5 để tiếp tục mua sắm.</td><td>Must</td></tr>
+<tr><td>US06</td><td>Là khách hàng, tôi muốn sắp xếp giá và chỉ hiện hàng còn để so sánh dễ hơn.</td><td>Should</td></tr>
+<tr><td>US07</td><td>Là khách hàng, tôi muốn xem sản phẩm tương tự để có thêm lựa chọn.</td><td>Should</td></tr>
+<tr><td>US08</td><td>Là khách hàng, tôi muốn gửi đơn hàng để cửa hàng tiếp nhận yêu cầu mua.</td><td>Should</td></tr>
+<tr><td>US09</td><td>Là khách hàng, tôi muốn lưu sản phẩm yêu thích để xem lại sau.</td><td>Could</td></tr>
+<tr><td>US10</td><td>Là khách hàng, tôi muốn thanh toán trực tuyến để hoàn tất mua hàng trên web.</td><td>Won’t trong phạm vi kỳ này</td></tr></table>
+<p class="note">Must: bắt buộc · Should: nên có · Could: có thể bổ sung · Won’t: chưa thực hiện trong phạm vi này. Đây là phạm vi đề xuất cho dự án cuối kỳ.</p></section>
+<section class="page"><h2>3. Sitemap</h2><p>Layout dùng chung Header / Outlet / Footer.</p><div class="maps"><span>/ Trang chủ</span><span>/products/:id Chi tiết</span><span>/cart Giỏ hàng</span><span>/about Giới thiệu</span><span>/category/:name Danh mục</span><span>* Trang 404</span></div>
+<p>Trang chủ → Chi tiết → Giỏ hàng. Chi tiết → Danh mục / Sản phẩm tương tự. Header liên kết Trang chủ, Giới thiệu và Giỏ hàng.</p>
+<h2>4. Wireframe ba trang chính</h2><div class="wireframes">
+<div><h3>Trang chủ</h3><div class="frame"><div class="box">Logo | Menu | Giỏ (n)</div><div class="box">Banner Apple</div><div class="box">Tìm kiếm · Danh mục<br>Sắp xếp · Còn hàng</div><div class="grid"><div>Ảnh<br>Tên · Giá<br>Thêm giỏ</div><div>Ảnh<br>Tên · Giá<br>Thêm giỏ</div></div><div class="box">Footer</div></div></div>
+<div><h3>Chi tiết sản phẩm</h3><div class="frame"><div class="box">Logo | Menu | Giỏ (n)</div><div class="box">Ảnh sản phẩm</div><div class="box">Danh mục · Tên<br>Cấu hình · Giá · Mô tả<br>Tồn kho · Số lượng<br>[Mua ngay]</div><div class="box">Tối đa 3 sản phẩm tương tự</div><div class="box">Footer</div></div></div>
+<div><h3>Giỏ hàng</h3><div class="frame"><div class="box">Logo | Menu | Giỏ (n)</div><div class="box">Giỏ hàng | Xóa hết</div><div class="box">Sản phẩm · Đơn giá<br>[−] Số lượng [+]<br>Thành tiền · Xóa</div><div class="box">Tổng tiền<br>[Đặt hàng]</div><div class="box">Tiếp tục mua sắm</div><div class="box">Footer</div></div></div></div>
+<h2>5. Điều kiện kiểm tra</h2><p>Liên kết chuyển trang không tải lại toàn bộ web. Trang chủ có trạng thái tải và lỗi. Giỏ hàng dùng chung giữa các trang và giữ nguyên sau F5. Không mua hàng hết kho hoặc vượt tồn kho. URL không tồn tại có thông báo và đường về trang chủ.</p></section></html>
