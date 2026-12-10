@@ -591,6 +591,8 @@ main { flex: 1; }
 .cart-table th { background: var(--surface); }
 .cart-table td { white-space: nowrap; }
 .cart-summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-block: 28px; }
+.checkout-form { display: grid; gap: 14px; max-width: 480px; margin-bottom: 20px; }
+.checkout-form .btn { justify-self: start; }
 .about-page { max-width: 800px; }
 .about-page p + p { margin-top: 16px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
