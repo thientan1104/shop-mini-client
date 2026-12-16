@@ -17,7 +17,6 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <p>© {year} iMeoShop</p>
-          <a href="https://www.apple.com/vn/">Ảnh sản phẩm từ Apple</a>
         </div>
       </div>
     </footer>

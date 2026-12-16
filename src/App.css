@@ -606,3 +606,14 @@ main { flex: 1; }
 .pager button:disabled,.actions button:disabled{opacity:.5;cursor:default}
 .error{color:#b62424}
 .error:empty{display:none}
+
+.account{display:grid;gap:16px;width:min(92%,440px);margin:24px auto;padding:28px;border-radius:22px;background:var(--surface)}
+.account label{display:grid;gap:7px;font-size:14px;font-weight:500;min-width:0}
+.account input,.account select,.orderrow select{font:inherit;padding:12px;border:1px solid #bbb;border-radius:10px;background:white;min-width:0;width:100%}
+.account .btn{background:#06c;color:white;cursor:pointer}
+.adminform{width:100%;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.adminform .actions{margin:0;align-self:end}
+.orderrow{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--border);padding:20px 0}
+.orderrow select,.orderrow span{width:auto;margin-left:auto}
+.nav{align-items:center;flex-wrap:wrap;gap:14px}
+@media(max-width:960px){.header-inner{grid-template-columns:1fr auto;padding:12px 0}.nav{display:flex;grid-column:1/-1;grid-row:2;justify-content:center}}
