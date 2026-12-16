@@ -2,6 +2,7 @@ export type ProductCategory = "iPhone" | "iPad" | "Mac" | "Apple Watch";
 
 export type Product = {
   id: number;
+  categoryId?: number;
   name: string;
   details: string;
   price: number;

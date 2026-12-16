@@ -1,0 +1,58 @@
+body {
+  font: 16px/1.5 system-ui;
+  background: #fff8ef;
+  color: #153e45;
+}
+main {
+  width: min(1120px, 94%);
+  margin: 40px auto;
+}
+fieldset {
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+fieldset > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr));
+  gap: 18px;
+}
+article,
+section {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 5px 22px #6036000b;
+}
+article {
+  display: grid;
+  gap: 8px;
+}
+form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+input,
+button {
+  padding: 10px 15px;
+  border: 1px solid #bbcccc;
+  border-radius: 12px;
+  font: inherit;
+}
+button {
+  background: #116662;
+  color: white;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+}
+[role="alert"] {
+  color: #ae271b;
+}
+h3,
+p {
+  margin: 8px 0;
+}

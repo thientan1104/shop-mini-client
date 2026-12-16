@@ -1,40 +1,115 @@
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
+import { useSearchParams } from "react-router";
 import Banner from "../components/Banner";
-import SearchBar from "../components/SearchBar";
 import ProductList from "../components/ProductList";
-import type { Product } from "../data/products";
-import { getProducts } from "../services/productService";
-import { filterProducts, getCategories } from "../utils/product";
-import type { SortOrder } from "../utils/product";
+import SearchBar from "../components/SearchBar";
+import {
+  getCategories,
+  getPage,
+  type Category,
+  type ProductPage,
+} from "../services/productService";
 export default function HomePage() {
-  const [products, setProducts] = useState<Product[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
-  const [keyword, setKeyword] = useState("");
-  const [category, setCategory] = useState("");
-  const [sort, setSort] = useState<SortOrder | "">("");
-  const [inStockOnly, setInStockOnly] = useState(false);
+  const [params, set] = useSearchParams();
+  const [cats, setCats] = useState<Category[]>([]);
+  const [data, show] = useState<ProductPage>();
+  const [error, fail] = useState("");
+  const categoryId = params.get("categoryId") || "";
+  const keyword = params.get("keyword") || "";
+  const sort = params.get("sort") || "newest";
+  const inStock = params.get("inStock") === "1";
+  const page = Number(params.get("page") || 1);
+  function change(key: string, value: string) {
+    const q = new URLSearchParams(params);
+    q.delete("page");
+    if (value) q.set(key, value);
+    else q.delete(key);
+    set(q, { replace: key === "keyword", preventScrollReset: true });
+  }
+  useEffect(() => {
+    getCategories()
+      .then(setCats)
+      .catch((e) => fail(e.message));
+  }, []);
+  // Đợi người dùng gõ xong và bỏ qua phản hồi cũ.
   useEffect(() => {
     let active = true;
-    getProducts().then((data) => { if (active) setProducts(data); })
-      .catch((err: Error) => { if (active) setError(err.message); })
-      .finally(() => { if (active) setLoading(false); });
-    return () => { active = false; };
-  }, []);
-  if (loading) return <p className="container status">Đang tải sản phẩm...</p>;
-  if (error) return <p role="alert" className="container status error">{error}</p>;
-  const filtered = filterProducts(products, { keyword, category: category || undefined, sort: sort || undefined });
-  const visible = inStockOnly ? filtered.filter((p) => p.stock > 0) : filtered;
-  return <>
-    {products[0] && <Banner product={products[0]} />}
-    <div className="container catalog" id="featured-products">
-      <SearchBar keyword={keyword} category={category} sort={sort} categories={getCategories(products)}
-        inStockOnly={inStockOnly} onKeywordChange={setKeyword} onCategoryChange={setCategory}
-        onSortChange={setSort} onInStockChange={setInStockOnly} />
-      <ProductList title="Sản phẩm" items={visible} />
-      <ProductList title="Giá đến 15 triệu đồng" items={filterProducts(visible, { maxPrice: 15000000, sort: sort || "asc" })} />
-      <ProductList title="Điện thoại iPhone" items={filterProducts(visible, { category: "iPhone" })} />
-      <ProductList title="Sản phẩm sắp hết hàng" items={visible.filter((p) => p.stock >= 1 && p.stock <= 5)} />
-    </div>
-  </>;
+    const timer = setTimeout(() => {
+      fail("");
+      show(undefined);
+      getPage({
+        categoryId: categoryId || undefined,
+        keyword: keyword.trim() || undefined,
+        sort,
+        page,
+        limit: 8,
+        inStock: inStock ? "1" : undefined,
+      })
+        .then((v) => {
+          if (active) show(v);
+        })
+        .catch((e) => {
+          if (active) fail(e.message);
+        });
+    }, 400);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [categoryId, keyword, sort, page, inStock]);
+  return (
+    <>
+      {
+        <div>
+          {!params.size && data?.items[0] && <Banner product={data.items[0]} />}
+        </div>
+      }
+      <div className="container catalog" id="featured-products">
+        <SearchBar
+          keyword={keyword}
+          category={cats.find((v) => v.id === Number(categoryId))?.name || ""}
+          categories={cats.map((v) => v.name)}
+          sort={
+            sort === "price_asc" ? "asc" : sort === "price_desc" ? "desc" : ""
+          }
+          inStockOnly={inStock}
+          onCategoryChange={(v) =>
+            change(
+              "categoryId",
+              String(cats.find((t) => t.name === v)?.id || ""),
+            )
+          }
+          onKeywordChange={(v) => change("keyword", v)}
+          onSortChange={(v) => change("sort", v ? "price_" + v : "")}
+          onInStockChange={(v) => change("inStock", v ? "1" : "")}
+        />
+        {error ? (
+          <p role="alert" className="error">
+            {error}
+          </p>
+        ) : !data ? (
+          <p>Đang tải sản phẩm…</p>
+        ) : (
+          <>
+            <ProductList title="Sản phẩm" items={data.items} />
+            <div className="pager">
+              <button
+                disabled={page <= 1}
+                onClick={() => change("page", String(page - 1))}
+              >
+                ← Trước
+              </button>
+              Trang {data.page}/{data.totalPages} · {data.total} sản phẩm
+              <button
+                disabled={page >= data.totalPages}
+                onClick={() => change("page", String(page + 1))}
+              >
+                Sau →
+              </button>
+            </div>
+          </>
+        )}
+      </div>
+    </>
+  );
 }

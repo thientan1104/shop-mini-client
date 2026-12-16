@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import type { SortOrder } from "../utils/product";
 
 type Props = {
@@ -13,6 +14,12 @@ type Props = {
 };
 
 export default function SearchBar(props: Props) {
+  // Trình duyệt giữ chuỗi đang gõ trong lúc router cập nhật URL.
+  const input = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (input.current && document.activeElement !== input.current)
+      input.current.value = props.keyword;
+  }, [props.keyword]);
   return (
     <div className="search-bar">
       <label className="search-field">
@@ -20,22 +27,33 @@ export default function SearchBar(props: Props) {
         <input
           type="search"
           placeholder="Tìm sản phẩm..."
-          value={props.keyword}
+          ref={input}
+          defaultValue={props.keyword}
           onChange={(event) => props.onKeywordChange(event.target.value)}
         />
       </label>
       <label className="search-field">
         <span>Danh mục</span>
-        <select value={props.category} onChange={(event) => props.onCategoryChange(event.target.value)}>
+        <select
+          value={props.category}
+          onChange={(event) => props.onCategoryChange(event.target.value)}
+        >
           <option value="">Tất cả danh mục</option>
           {props.categories.map((category) => (
-            <option key={category} value={category}>{category}</option>
+            <option key={category} value={category}>
+              {category}
+            </option>
           ))}
         </select>
       </label>
       <label className="search-field">
         <span>Sắp xếp</span>
-        <select value={props.sort} onChange={(event) => props.onSortChange(event.target.value as SortOrder | "")}>
+        <select
+          value={props.sort}
+          onChange={(event) =>
+            props.onSortChange(event.target.value as SortOrder | "")
+          }
+        >
           <option value="">Sắp xếp mặc định</option>
           <option value="asc">Giá tăng dần</option>
           <option value="desc">Giá giảm dần</option>

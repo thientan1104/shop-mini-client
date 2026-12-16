@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone Duo",
+    "details": "256 GB",
+    "price": 64999000,
+    "image": "/images/apple/iphone-duo.webp",
+    "category": "iPhone",
+    "stock": 4,
+    "description": "iPhone Duo – 256 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 2,
+    "name": "iPhone 18 Pro",
+    "details": "256 GB",
+    "price": 38999000,
+    "image": "/images/apple/iphone-18-pro.webp",
+    "category": "iPhone",
+    "stock": 8,
+    "description": "iPhone 18 Pro – 256 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 3,
+    "name": "iPhone 18 Pro Max",
+    "details": "256 GB",
+    "price": 41999000,
+    "image": "/images/apple/iphone-18-pro.webp",
+    "category": "iPhone",
+    "stock": 0,
+    "description": "iPhone 18 Pro Max – 256 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 4,
+    "name": "iPhone Air",
+    "details": "256 GB",
+    "price": 34999000,
+    "image": "/images/apple/iphone-air.webp",
+    "category": "iPhone",
+    "stock": 5,
+    "description": "iPhone Air – 256 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 5,
+    "name": "iPhone 17",
+    "details": "256 GB",
+    "price": 28999000,
+    "image": "/images/apple/iphone-17.webp",
+    "category": "iPhone",
+    "stock": 12,
+    "description": "iPhone 17 – 256 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 6,
+    "name": "iPhone 17",
+    "details": "512 GB",
+    "price": 34999000,
+    "image": "/images/apple/iphone-17.webp",
+    "category": "iPhone",
+    "stock": 7,
+    "description": "iPhone 17 – 512 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 7,
+    "name": "iPhone 17e",
+    "details": "256 GB",
+    "price": 21999000,
+    "image": "/images/apple/iphone-17e.webp",
+    "category": "iPhone",
+    "stock": 10,
+    "description": "iPhone 17e – 256 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 8,
+    "name": "iPhone 16",
+    "details": "128 GB",
+    "price": 24999000,
+    "image": "/images/apple/iphone-16.webp",
+    "category": "iPhone",
+    "stock": 6,
+    "description": "iPhone 16 – 128 GB. Thuộc danh mục iPhone tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 9,
+    "name": "iPad Pro 13 inch",
+    "details": "Wi‑Fi · 256 GB",
+    "price": 45999000,
+    "image": "/images/apple/ipad-pro.jpg",
+    "category": "iPad",
+    "stock": 4,
+    "description": "iPad Pro 13 inch – Wi‑Fi · 256 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 10,
+    "name": "iPad Pro 11 inch",
+    "details": "Wi‑Fi · 256 GB",
+    "price": 35599000,
+    "image": "/images/apple/ipad-pro.jpg",
+    "category": "iPad",
+    "stock": 8,
+    "description": "iPad Pro 11 inch – Wi‑Fi · 256 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 11,
+    "name": "iPad Air 13 inch",
+    "details": "Wi‑Fi · 128 GB",
+    "price": 22999000,
+    "image": "/images/apple/ipad-air.jpg",
+    "category": "iPad",
+    "stock": 6,
+    "description": "iPad Air 13 inch – Wi‑Fi · 128 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 12,
+    "name": "iPad Air 11 inch",
+    "details": "Wi‑Fi · 128 GB",
+    "price": 16999000,
+    "image": "/images/apple/ipad-air.jpg",
+    "category": "iPad",
+    "stock": 10,
+    "description": "iPad Air 11 inch – Wi‑Fi · 128 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 13,
+    "name": "iPad",
+    "details": "Wi‑Fi · 128 GB",
+    "price": 9999000,
+    "image": "/images/apple/ipad.jpg",
+    "category": "iPad",
+    "stock": 15,
+    "description": "iPad – Wi‑Fi · 128 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 14,
+    "name": "iPad",
+    "details": "Wi‑Fi · 256 GB",
+    "price": 12799000,
+    "image": "/images/apple/ipad.jpg",
+    "category": "iPad",
+    "stock": 7,
+    "description": "iPad – Wi‑Fi · 256 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 15,
+    "name": "iPad mini",
+    "details": "Wi‑Fi · 128 GB",
+    "price": 13999000,
+    "image": "/images/apple/ipad-mini.jpg",
+    "category": "iPad",
+    "stock": 5,
+    "description": "iPad mini – Wi‑Fi · 128 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 16,
+    "name": "iPad mini",
+    "details": "Wi‑Fi · 256 GB",
+    "price": 16799000,
+    "image": "/images/apple/ipad-mini.jpg",
+    "category": "iPad",
+    "stock": 0,
+    "description": "iPad mini – Wi‑Fi · 256 GB. Thuộc danh mục iPad tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 17,
+    "name": "MacBook Neo",
+    "details": "13 inch · 256 GB SSD",
+    "price": 19499000,
+    "image": "/images/apple/macbook-neo.webp",
+    "category": "Mac",
+    "stock": 10,
+    "description": "MacBook Neo – 13 inch · 256 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 18,
+    "name": "MacBook Air 13 inch",
+    "details": "512 GB SSD",
+    "price": 35999000,
+    "image": "/images/apple/macbook-air.webp",
+    "category": "Mac",
+    "stock": 9,
+    "description": "MacBook Air 13 inch – 512 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 19,
+    "name": "MacBook Air 15 inch",
+    "details": "512 GB SSD",
+    "price": 41999000,
+    "image": "/images/apple/macbook-air.webp",
+    "category": "Mac",
+    "stock": 6,
+    "description": "MacBook Air 15 inch – 512 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 20,
+    "name": "MacBook Pro 14 inch",
+    "details": "512 GB SSD",
+    "price": 54999000,
+    "image": "/images/apple/macbook-pro.webp",
+    "category": "Mac",
+    "stock": 5,
+    "description": "MacBook Pro 14 inch – 512 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 21,
+    "name": "MacBook Pro 16 inch",
+    "details": "1 TB SSD",
+    "price": 72999000,
+    "image": "/images/apple/macbook-pro.webp",
+    "category": "Mac",
+    "stock": 4,
+    "description": "MacBook Pro 16 inch – 1 TB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 22,
+    "name": "iMac 24 inch",
+    "details": "256 GB SSD",
+    "price": 41499000,
+    "image": "/images/apple/imac.webp",
+    "category": "Mac",
+    "stock": 6,
+    "description": "iMac 24 inch – 256 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 23,
+    "name": "Mac mini",
+    "details": "256 GB SSD",
+    "price": 24999000,
+    "image": "/images/apple/mac-mini.webp",
+    "category": "Mac",
+    "stock": 8,
+    "description": "Mac mini – 256 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 24,
+    "name": "Mac Studio",
+    "details": "512 GB SSD",
+    "price": 69999000,
+    "image": "/images/apple/mac-studio.webp",
+    "category": "Mac",
+    "stock": 0,
+    "description": "Mac Studio – 512 GB SSD. Thuộc danh mục Mac tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 25,
+    "name": "Apple Watch Series 12",
+    "details": "42 mm · GPS",
+    "price": 11499000,
+    "image": "/images/apple/watch-series-12.webp",
+    "category": "Apple Watch",
+    "stock": 10,
+    "description": "Apple Watch Series 12 – 42 mm · GPS. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 26,
+    "name": "Apple Watch Series 12",
+    "details": "46 mm · GPS",
+    "price": 12299000,
+    "image": "/images/apple/watch-series-12.webp",
+    "category": "Apple Watch",
+    "stock": 8,
+    "description": "Apple Watch Series 12 – 46 mm · GPS. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 27,
+    "name": "Apple Watch Series 12",
+    "details": "42 mm · GPS + Cellular",
+    "price": 13999000,
+    "image": "/images/apple/watch-series-12.webp",
+    "category": "Apple Watch",
+    "stock": 6,
+    "description": "Apple Watch Series 12 – 42 mm · GPS + Cellular. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 28,
+    "name": "Apple Watch Series 12",
+    "details": "46 mm · GPS + Cellular",
+    "price": 14999000,
+    "image": "/images/apple/watch-series-12.webp",
+    "category": "Apple Watch",
+    "stock": 4,
+    "description": "Apple Watch Series 12 – 46 mm · GPS + Cellular. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 29,
+    "name": "Apple Watch SE 3",
+    "details": "40 mm · GPS",
+    "price": 6999000,
+    "image": "/images/apple/watch-se-3.webp",
+    "category": "Apple Watch",
+    "stock": 12,
+    "description": "Apple Watch SE 3 – 40 mm · GPS. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 30,
+    "name": "Apple Watch SE 3",
+    "details": "44 mm · GPS",
+    "price": 7799000,
+    "image": "/images/apple/watch-se-3.webp",
+    "category": "Apple Watch",
+    "stock": 9,
+    "description": "Apple Watch SE 3 – 44 mm · GPS. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 31,
+    "name": "Apple Watch SE 3",
+    "details": "44 mm · GPS + Cellular",
+    "price": 9299000,
+    "image": "/images/apple/watch-se-3.webp",
+    "category": "Apple Watch",
+    "stock": 5,
+    "description": "Apple Watch SE 3 – 44 mm · GPS + Cellular. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  },
+  {
+    "id": 32,
+    "name": "Apple Watch Ultra 4",
+    "details": "49 mm · GPS + Cellular",
+    "price": 23999000,
+    "image": "/images/apple/watch-ultra-4.webp",
+    "category": "Apple Watch",
+    "stock": 0,
+    "description": "Apple Watch Ultra 4 – 49 mm · GPS + Cellular. Thuộc danh mục Apple Watch tại iMeoShop. Giá và tồn kho dùng cho bài thực hành."
+  }
+]
