@@ -21,12 +21,15 @@ export type OrderInput = {
 export type CreatedOrder = Omit<OrderInput, "items"> & {
   id: number;
   total: number;
+  createdAt: string;
   status: string;
   items: {
     productId: number;
     quantity: number;
     unitPrice: number;
     name: string;
+    image?: string;
+    details?: string;
   }[];
 };
 export async function getProducts() {

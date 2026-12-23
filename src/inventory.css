@@ -1,0 +1,56 @@
+main:has(.inventory){background:#f5f6f8;padding:36px 0 70px}
+.inventory{width:min(1200px,93%);margin:auto;color:#181b23;font-size:14px}
+.inv-head,.inv-tools,.inv-actions,.inv-tabs,.inv-pair,.inv-preview{display:flex;align-items:center;gap:12px}
+.inv-head{justify-content:space-between;margin-bottom:25px}
+.inventory small{color:#626976;font-size:13px;line-height:1.5}
+.inv-head small{font-weight:600;color:#57627a}
+.inventory h1{font-size:clamp(26px,3vw,38px);margin:3px 0 0;letter-spacing:-.04em}
+.inventory button,.inventory :is(select,input,textarea){font:inherit;color:inherit;border:1px solid #dfe2e7;border-radius:12px;background:white;padding:11px 14px;min-width:0}
+.inventory button{cursor:pointer;font-weight:600;transition:background .15s}
+.inventory button:hover{background:#e8edfa}
+.inventory button:disabled{opacity:.55;cursor:wait}
+.inventory .inv-save{background:#0863dc;color:white;border:none;padding:14px 21px;border-radius:30px}
+.inventory .inv-save:hover{background:#034eb5}
+.inv-tools{flex-wrap:wrap;margin-bottom:22px}
+.inv-tabs{margin-right:auto;gap:4px;flex-wrap:wrap}
+.inv-tabs button{background:transparent;border:none;border-radius:24px;color:#4d5564}
+.inv-tabs b{margin-left:5px;font-size:12px;opacity:.85}
+.inv-tabs button[aria-pressed=true]{background:#191e2b;color:white}
+.inv-tools input{width:235px}
+.inv-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.inv-list article{background:white;border-radius:22px;padding:9px;border:1px solid #e5e8ee;display:flex;flex-direction:column;box-shadow:0 4px 12px #19264405}
+.inv-info{display:block;flex:1;overflow-wrap:anywhere}
+.inv-visual{height:175px;border-radius:15px;background:#f2f4f8;position:relative;display:grid;place-items:center;overflow:hidden}
+.inv-visual>span:first-child,.inv-visual>span:nth-child(2){position:absolute;top:10px;font-size:12px;font-weight:600;z-index:0}
+.inv-visual>span:first-child{left:12px;color:#687184;top:14px}
+.inv-visual>span:nth-child(2){right:10px;border-radius:20px;padding:4px 9px;background:white}
+.inv-visual .ready{color:#007454}
+.inv-visual .low{color:#a55603}
+.inv-visual .sold{color:#c72e44}
+.inv-thumb{display:grid;place-items:center;color:#8794a8}
+.inv-thumb img{width:100%;height:100%;object-fit:contain}
+.inv-visual .inv-thumb{width:80%;height:134px;margin-top:23px}
+.inv-visual img{height:134px;transition:transform .2s}
+.inv-info:hover img{transform:scale(1.05)}
+.inv-info h2{font-size:18px;letter-spacing:-.025em;margin:15px 9px 2px}
+.inv-info:hover h2{color:#0564cf}
+.inv-info small{display:block;margin:0 9px}
+.inv-actions{border-top:1px solid #eceef2;margin:13px 8px 4px;padding-top:11px;gap:6px;flex-wrap:wrap}
+.inv-actions strong{margin-right:auto;font-size:16px;letter-spacing:-.025em}
+.inv-actions button{padding:0 11px;height:34px;background:#edf4ff;color:#075bc1;border:none;font-size:13px}
+.inv-actions button:last-child{display:grid;place-items:center;background:#f6f6f8;color:#606674;padding:0;width:34px}
+.inv-actions button:last-child:hover{color:#c01c31;background:#ffedef}
+.inventory dialog{margin:0 0 0 auto;width:min(440px,100%);max-width:100%;height:100dvh;max-height:100dvh;border:none;color:inherit}
+.inventory dialog[open]{animation:inv-slide .2s ease-out}
+@keyframes inv-slide{from{transform:translateX(100%)}}
+.inventory dialog::backdrop{background:#0b152957;backdrop-filter:blur(3px)}
+.inventory form{display:grid;padding:28px;gap:16px}
+.inventory label{display:grid;gap:7px;min-width:0;flex:1;font-weight:600}
+.inventory form :is(input,select,textarea){width:100%;font-weight:400;background:#f8f9fb;resize:vertical}
+.inv-preview{color:#626976;font-size:13px}
+.inv-preview .inv-thumb,.inv-preview img{width:72px;height:72px;background:#f4f6f9;border-radius:12px}
+.inventory p{padding:12px 0;color:#06734c}
+.inventory [role=alert]{color:#ba243d}
+@media(max-width:1150px){.inv-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.inv-list{grid-template-columns:repeat(2,minmax(0,1fr))}.inv-tabs{width:100%}.inv-tools input{flex:1}}
+@media(max-width:600px){.inv-list{grid-template-columns:100%}.inv-head{align-items:start;flex-wrap:wrap}.inventory .inv-save{padding:12px}.inv-tabs button{padding:9px;font-size:13px}.inv-tabs{display:grid;grid-template-columns:1fr 1fr}.inventory form{padding:18px}.inv-tools select{max-width:46%}}

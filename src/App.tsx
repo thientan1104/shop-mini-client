@@ -13,6 +13,7 @@ import NotFoundPage from "./pages/NotFoundPage";
 import CategoryPage from "./pages/CategoryPage";
 import "./App.css";
 import "./storefront.css";
+import "./inventory.css";
 export default function App() {
   return (
     <Routes>
